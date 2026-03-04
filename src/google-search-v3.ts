@@ -13,6 +13,12 @@ import express from 'express';
 
 // API Validation Function - checks Google API connectivity at startup
 async function validateGoogleAPI(): Promise<{ valid: boolean; warning?: string }> {
+  // Skip validation in test mode
+  if (process.env.IFLOW_TEST_MODE === 'true') {
+    console.error('Running in test mode - skipping API validation');
+    return { valid: true };
+  }
+
   const apiKey = process.env.GOOGLE_API_KEY;
   const searchEngineId = process.env.GOOGLE_SEARCH_ENGINE_ID;
 

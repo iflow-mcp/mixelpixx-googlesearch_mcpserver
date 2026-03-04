@@ -1,10 +1,10 @@
 {
-  "name": "google-search-mcp",
+  "name": "@iflow-mcp/mixelpixx-googlesearch-mcpserver",
   "version": "3.0.0",
   "description": "Enhanced MCP server for Google search with AI-powered research synthesis, source quality assessment, and deduplication",
   "type": "module",
   "bin": {
-    "google-search-mcp": "./dist/google-search-v3.js"
+    "iflow-mcp-mixelpixx-googlesearch-mcpserver": "./dist/google-search-v3.js"
   },
   "files": [
     "dist/**/*",
